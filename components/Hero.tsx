@@ -10,9 +10,6 @@ export default function Hero() {
           .plane-icon { animation: none !important; }
         }
       `}</style>
-      <div className="text-[13px] font-medium tracking-wide text-muted uppercase mb-6">
-        field notes from Taiwan
-      </div>
       <h1 className="font-display font-bold text-[clamp(30px,4.6vw,56px)] leading-[1.18] tracking-tight text-ink">
         Writing my way through a country that isn&apos;t mine.
       </h1>

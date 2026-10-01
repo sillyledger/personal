@@ -16,7 +16,7 @@ async function getPosts(): Promise<Post[]> {
     .eq("target_site", "pieter.tw")
     .eq("status", "published")
     .order("published_at", { ascending: false })
-    .limit(3);
+    .limit(6);
 
   if (error) {
     console.error("Failed to load posts:", error);
