@@ -1,13 +1,5 @@
 const projects = [
   {
-    name: "Sorano",
-    url: "sorano.space",
-    href: "https://sorano.space",
-    initial: "S",
-    desc: "Your product roadmap, publicly shared. Show users what you're building — one clean link, no login required.",
-    tags: ["SaaS", "Indie", "Active"],
-  },
-  {
     name: "TWO Docs",
     url: "two.so",
     href: "https://two.so",

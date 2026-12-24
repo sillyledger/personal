@@ -111,7 +111,7 @@ export default function AboutPage() {
               Companies
             </div>
             <div className="text-[15px] mt-1 text-ink">
-              Ryoka · Aegos Intel · Sorano
+              Ryoka · Aegos Intel
             </div>
           </div>
           <div>

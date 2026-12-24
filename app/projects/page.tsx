@@ -12,7 +12,6 @@ type Project = {
 
 const projects: Project[] = [
   { flightNo: "RY-01", name: "Ryoka Group", url: "ryoka.xyz", gate: "Holding · Investing", status: "active", statusLabel: "On time", year: "2025" },
-  { flightNo: "SO-02", name: "Sorano", url: "sorano.space", gate: "SaaS · Indie", status: "active", statusLabel: "Active", year: "2026" },
   { flightNo: "TD-03", name: "TWO Docs", url: "two.so", gate: "SaaS · B2B & B2C", status: "active", statusLabel: "Active", year: "2026" },
   { flightNo: "AI-04", name: "Aegos Intel", url: "aegosintel.com", gate: "SaaS · B2B", status: "building", statusLabel: "In progress", year: "2026" },
   { flightNo: "KI-05", name: "Kiroka", url: "subscription tracker", gate: "Free · Donation", status: "active", statusLabel: "Active", year: "2026" },
